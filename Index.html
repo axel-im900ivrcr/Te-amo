@@ -1,1 +1,121 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feliz cumple 18, Yazmin 🎂</title>
+<style>
+:root{--bg:#1b1030;--bg2:#3a1450;--tx:#fff4f8;--mut:#e9c9da;--card:rgba(255,255,255,.12);--ac:#ff6fa5;--ac2:#ffc371;--nav:rgba(27,16,48,.88);box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root{--bg:#fff0f5;--bg2:#ffd9e8;--tx:#4a1530;--mut:#8a4a66;--card:rgba(255,255,255,.75);--nav:rgba(255,240,245,.92)}}
+*{box-sizing:border-box}html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100%;font-family:Georgia,'Times New Roman',serif;color:var(--tx);background:linear-gradient(160deg,var(--bg),var(--bg2));background-attachment:fixed;text-align:center;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:20}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--nav);backdrop-filter:blur(10px);display:none;align-items:center;gap:6px;padding:8px 10px}
+header.on{display:flex}
+nav{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a{white-space:nowrap;padding:8px 14px;border-radius:99px;color:var(--mut);text-decoration:none;font-size:.95rem}
+nav a.act{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#3a0f26;font-weight:bold}
+#mus{flex:none;width:42px;height:42px;padding:0;font-size:1.2rem}
+main{max-width:560px;margin:0 auto}
+.pg{min-height:calc(100vh - 70px);display:none;flex-direction:column;align-items:center;justify-content:center;padding:26px 22px 40px;gap:18px;animation:in .6s ease}
+.pg.on{display:flex}
+@keyframes in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+h1{font-size:2.1rem;margin:0;line-height:1.2}h2{font-size:1.6rem;margin:0}
+p{margin:0;color:var(--mut);max-width:420px;line-height:1.55;font-size:1.05rem}
+.big{font-size:5.5rem;font-weight:bold;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+button,a.btn{font:inherit;font-size:1.05rem;border:0;border-radius:99px;padding:13px 26px;background:linear-gradient(90deg,var(--ac),var(--ac2));color:#3a0f26;font-weight:bold;cursor:pointer;text-decoration:none;box-shadow:0 8px 24px rgba(255,111,165,.3)}
+button.ghost{background:var(--card);color:var(--tx);box-shadow:none}
+.card{background:var(--card);border-radius:22px;padding:22px;max-width:380px;width:100%}
+.fx{position:fixed;bottom:-40px;pointer-events:none;animation:up linear forwards;z-index:5}
+@keyframes up{to{transform:translateY(-115vh) rotate(40deg);opacity:0}}
+#intro{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:linear-gradient(160deg,var(--bg),var(--bg2));padding:24px}
+#intro.off{display:none}
+.env{font-size:5.5rem;cursor:pointer;animation:wob 1.6s infinite}
+@keyframes wob{50%{transform:rotate(-8deg) scale(1.1)}}
+.pic{width:210px;height:210px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:5px solid var(--ac);box-shadow:0 0 0 8px var(--card),0 14px 40px rgba(255,111,165,.45);animation:fl2 4s ease-in-out infinite}
+@keyframes fl2{50%{transform:translateY(-8px)}}
+.polar{background:#fff;padding:10px 10px 36px;border-radius:6px;transform:rotate(-3deg);box-shadow:0 14px 34px rgba(0,0,0,.4);width:230px}
+.polar img{width:100%;height:270px;object-fit:cover;object-position:50% 20%;display:block;border-radius:3px}
+.polar span{display:block;color:#5a2540;margin-top:8px;font-style:italic}
+.vids{display:flex;gap:14px;justify-content:center;align-items:flex-start}
+.vids video{border-radius:18px;background:#000;box-shadow:0 10px 26px rgba(0,0,0,.4);display:block}
+#v1{width:140px;height:250px;object-fit:cover}#v2{width:140px;height:140px;object-fit:cover}
+.reason{min-height:80px;display:flex;align-items:center;justify-content:center;font-size:1.25rem;line-height:1.4}
+.dots{display:flex;gap:7px}.dots i{width:10px;height:10px;border-radius:50%;background:var(--card)}.dots i.f{background:var(--ac)}
+.vinyl{width:170px;height:170px;border-radius:50%;background:repeating-radial-gradient(#111 0 3px,#222 3px 6px);display:flex;align-items:center;justify-content:center;animation:spin 6s linear infinite;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.vinyl b{width:70px;height:70px;border-radius:50%;background:#ff6fa5 center/cover;border:3px solid #111}
+.paused .vinyl{animation-play-state:paused}
+@keyframes spin{to{transform:rotate(360deg)}}
+.paper{background:#fff7e6;color:#5a3a1e;border-radius:6px;padding:22px 20px;max-width:390px;width:100%;text-align:left;box-shadow:0 14px 34px rgba(0,0,0,.35);border:1px solid #e5cf9f;line-height:1.5}
+.paper h2{text-align:center;font-size:1.3rem;letter-spacing:1px}.paper .cl{margin:12px 0 0;animation:in .6s ease}
+.paper .sg{text-align:right;font-style:italic;font-size:1.4rem;margin-top:14px}
+.cake{font-size:5rem;line-height:1}.cand{display:flex;gap:20px;font-size:2.6rem;cursor:pointer}
+.cand span{animation:fl .5s infinite alternate}.cand span.off{animation:none;filter:grayscale(1);opacity:.4}
+@keyframes fl{to{transform:translateY(-4px) scale(1.1)}}
+.btns{display:flex;gap:16px;align-items:center;justify-content:center;min-height:110px;flex-wrap:wrap}
+.nx{display:flex;gap:12px;justify-content:center;margin-top:14px;flex-wrap:wrap}.nx button{padding:11px 22px;font-size:1rem}
+.res{display:flex;flex-direction:column;gap:14px;align-items:center}
+</style></head><body>
+<div id="intro"><div class="env" onclick="enter()">💌</div><h1>Yazmin, tengo algo para ti…</h1><p>Toca el sobre para abrirlo</p></div>
+<header id="hd"><nav>
+<a href="#inicio">Inicio</a><a href="#razones">Razones</a><a href="#recuerdos">Recuerdos</a><a href="#cancion">Canción</a><a href="#testamento">Testamento</a><a href="#deseo">Deseo</a><a href="#pregunta">Pregunta</a></nav>
+<button id="mus" class="ghost" onclick="music()" aria-label="Música">🔊</button></header>
+<main>
+<div class="pg" id="inicio"><img class="pic" id="p1" alt="Yazmin"><p>Hoy es un día muy especial</p><div class="big">18</div><h1>¡Feliz cumpleaños, Yazmin! 🎉</h1><p>Hermosa, hoy cumples 18 y quise hacerte algo diferente, algo que se sintiera como tú. Aquí hay música, recuerdos y cosas que me nacen decirte. Recórrela con el menú de arriba o con los botones de abajo, y tómate tu tiempo, chiquita.</p></div>
 
+<div class="pg" id="razones"><h2>Cosas que me encantan de ti</h2><p>Toca el botón y descubre algunas de las muchas razones.</p><div class="card"><div class="reason" id="rs">Toca el botón 💗</div></div><div class="dots" id="dt"></div><button id="rb" onclick="nextR()">Descubrir</button></div>
+
+<div class="pg" id="recuerdos"><h2>Mi Yazmin 📸</h2><div class="polar"><img id="p2" alt="Yazmin"><span>Chiquita hermosa ✨</span></div><div class="vids"><video id="v1" autoplay muted loop playsinline></video><video id="v2" autoplay muted loop playsinline></video></div><p>Me encanta verte así, tal cual eres: con tu estilo y esa forma tan tuya de mirar que se queda grabada. Cada foto y cada video tuyo me recuerda lo afortunado que soy de conocerte.</p></div>
+
+<div class="pg" id="cancion"><h2>Tu canción 🎶</h2><div class="vinyl"><b id="cv"></b></div><div class="card"><p><b style="color:var(--tx)">«Te quiero tanto»</b><br>Kevin Kaarl</p></div><p>Es tu favorita, y hoy quise dedicártela. A veces las palabras no me alcanzan para decirte lo que siento, así que dejo que la canción hable por mí. Ponle volumen, cierra los ojos un ratito y piensa que va para ti.</p><button id="pl" onclick="music()">⏸ Pausar</button></div>
+
+<div class="pg" id="testamento"><div class="paper"><h2>📜 TESTAMENTO DE AMOR</h2><div id="tb"><p style="color:#8a6a45">Yo, el que más te quiere, en pleno uso de mis facultades emocionales, dejo a Yazmin lo siguiente:</p></div><div class="sg" id="sg"></div></div><button id="tbn" onclick="nextC()">Leer cláusula</button></div>
+
+<div class="pg" id="deseo"><h2>Pide un deseo 🎂</h2><p>Cierra los ojos un momento y piensa en lo que más quieres para este nuevo año de vida. Que se cumpla todo, hermosa, porque te lo mereces.</p><div class="cake">🎂</div><div class="cand" id="cd"><span>🕯️</span><span>🕯️</span><span>🕯️</span></div><p id="ct">Toca cada vela para apagarla</p></div>
+
+<div class="pg" id="pregunta"><h2>Una última cosa…</h2><p>Eres de las personas más bonitas que conozco. Contigo todo se siente más ligero, más lindo y más real. Hoy cumples 18 y quería decirte, sin miedo, lo que siento por ti. Piénsalo con calma, chiquita, y responde con el corazón.</p><h1 id="q">Yazmin, hermosa, ¿quieres ser mi novia? 💍</h1><p id="hint" style="font-size:.9rem;opacity:.85">⚠️ Solo tienes una oportunidad para elegir, así que piénsalo bien 💫</p><div class="btns"><button id="yes" onclick="yes()">¡Sí! 💖</button><button id="no" class="ghost" onclick="run(event)">No</button></div></div>
+</main>
+<script>
+var PH="media/foto.jpg",V1="media/video1.mp4",V2="media/video2.mp4",SONG="media/cancion.mp3";
+['p1','p2'].forEach(function(i){document.getElementById(i).src=PH});
+document.getElementById('v1').src=V1;document.getElementById('v2').src=V2;
+document.getElementById('cv').style.backgroundImage='url('+PH+')';
+var R=["Tu sonrisa, que le cambia el día a cualquiera, incluido el mío","Lo bien que me siento cada vez que hablamos, aunque sea de cualquier cosa","Tu forma tan única de ser, chiquita, que no se parece a nadie","Cómo te ríes de las cosas simples y haces que todo se vea más bonito","Lo hermosa que eres, por fuera y sobre todo por dentro","Que contigo hasta lo normal se vuelve especial","Tu mirada, esa que dice mucho aunque no digas nada","Que seas tú misma sin pedir permiso, y eso te hace increíble"];
+var C=["A ti, hermosa, te dejo todas mis risas, las de hoy y todas las que vienen.","Te dejo mi tiempo, porque contigo es el mejor tiempo que he pasado.","Te dejo mi hombro y mis oídos para cuando el día pese, chiquita; no tienes que cargar nada sola.","Te dejo la canción «Te quiero tanto» como himno oficial de todo lo que siento.","Te dejo mis abrazos, sin fecha de caducidad y sin límite de cantidad.","Te dejo mis ganas de verte sonreír, que no se acaban nunca.","Te dejo mis mensajes de buenos días y buenas noches, y mis mejores deseos para cada año que venga.","Y por último, te dejo mi corazón. Ya era tuyo desde hace rato."];
+var ri=0,ci=0,off=0,au=null,playing=false,done=false;
+var pages=['inicio','razones','recuerdos','cancion','testamento','deseo','pregunta'];
+function route(){var h=(location.hash||'#inicio').slice(1);if(pages.indexOf(h)<0)h='inicio';
+pages.forEach(function(p){document.getElementById(p).classList.toggle('on',p==h)});
+document.querySelectorAll('nav a').forEach(function(a){var on=a.getAttribute('href')=='#'+h;a.classList.toggle('act',on);if(on)a.scrollIntoView({inline:'center',block:'nearest'})});
+document.querySelectorAll('video').forEach(function(v){v.play().catch(function(){})});window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+pages.forEach(function(p,i){var d=document.createElement('div');d.className='nx';
+if(i>0){var a=document.createElement('button');a.className='ghost';a.textContent='← Atrás';a.onclick=function(){location.hash=pages[i-1]};d.appendChild(a)}
+if(i<pages.length-1){var b=document.createElement('button');b.textContent='Siguiente →';b.onclick=function(){location.hash=pages[i+1]};d.appendChild(b)}
+document.getElementById(p).appendChild(d)});
+function enter(){document.getElementById('intro').classList.add('off');document.getElementById('hd').classList.add('on');route();boom();
+au=new Audio(SONG);au.loop=true;au.volume=.7;au.play().then(function(){playing=true;ico()}).catch(function(){playing=false;ico()})}
+function ico(){document.getElementById('mus').textContent=playing?'🔊':'🔇';document.getElementById('pl').textContent=playing?'⏸ Pausar':'▶ Reproducir';document.getElementById('cancion').classList.toggle('paused',!playing)}
+function music(){if(!au)return;if(playing){au.pause();playing=false}else{au.play();playing=true}ico()}
+function fx(e,n){for(var i=0;i<n;i++){var d=document.createElement('div');d.className='fx';d.textContent=e[Math.floor(Math.random()*e.length)];d.style.left=Math.random()*95+'vw';d.style.fontSize=(14+Math.random()*26)+'px';d.style.animationDuration=(3+Math.random()*4)+'s';d.style.animationDelay=Math.random()+'s';document.body.appendChild(d);setTimeout(function(x){x.remove()},9000,d)}}
+function boom(){fx(['🎉','🎊','✨','💖','🎈','🌸'],36)}
+setInterval(function(){fx(['💗','✨','🌸'],1)},1000);
+var dt=document.getElementById('dt');R.forEach(function(){dt.appendChild(document.createElement('i'))});
+function nextR(){if(ri>=R.length){location.hash='recuerdos';return}
+document.getElementById('rs').textContent=R[ri];dt.children[ri].className='f';ri++;fx(['💗'],6);
+document.getElementById('rb').textContent=ri>=R.length?'Ver recuerdos 📸':'Otra más'}
+function nextC(){var b=document.getElementById('tbn');if(ci>=C.length){location.hash='deseo';return}
+var d=document.createElement('div');d.className='cl';d.innerHTML='<b>'+(ci+1)+'.</b> '+C[ci];document.getElementById('tb').appendChild(d);ci++;fx(['💗'],5);
+if(ci>=C.length){document.getElementById('sg').textContent='Firmado con todo mi cariño ✍️💌';b.textContent='Pedir un deseo 🎂'}else b.textContent='Siguiente cláusula'}
+document.querySelectorAll('#cd span').forEach(function(s){s.onclick=function(){if(s.classList.contains('off'))return;s.classList.add('off');off++;if(off==3){document.getElementById('ct').textContent='¡Deseo pedido! 🌟';boom();setTimeout(function(){location.hash='pregunta'},1800)}}});
+var WA='51924181009';
+function run(e){e.preventDefault();if(done)return;answer(false)}
+function yes(){answer(true)}
+function answer(si,re){if(done)return;done=true;try{if(!re)localStorage.setItem('yz2',si?'1':'0')}catch(e){}
+var msg=si?'Yazmin: ¡Sí quiero ser tu novia! 💖💍':'Yazmin: Gracias por todo, pero por ahora prefiero que sigamos como amigos 💛';
+document.getElementById('q').textContent=si?'¡Dijo que sí! 💖':'Gracias por ser sincera 💛';
+var u='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+document.querySelector('#pregunta .btns').innerHTML='<div class="res"><div class="big">'+(si?'💖':'💛')+'</div><p>Cuéntale tu respuesta para que le llegue.</p><a class="btn" target="_blank" rel="noopener" href="'+u+'">Enviar mi respuesta 💌</a></div>';
+document.getElementById('hint').textContent='Tu respuesta ya quedó guardada 💫';if(si){boom();setInterval(boom,2500)}if(!re)setTimeout(function(){location.href=u},600)}
+var rc=0;document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.res .big')){rc++;if(rc>=5){try{localStorage.removeItem('yz2')}catch(x){}location.reload()}}});
+try{var sv=localStorage.getItem('yz2');if(sv!==null)answer(sv==='1',true)}catch(e){}
+</script></body></html>
